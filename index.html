@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autonomous Multi-Agent Operations System</title>
+<meta name="description" content="A one-person AI builder operating an autonomous multi-agent system with layered rules, file-based handoffs, and independent verification.">
+<style>
+  :root { --ink:#14213d; --muted:#4b5563; --line:#e5e7eb; --bg:#f8fafc; --accent:#1d4ed8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
+  header, main, footer { max-width:960px; margin:0 auto; padding:0 20px; }
+  .hero { padding:72px 0 40px; }
+  .eyebrow { color:var(--accent); font-weight:600; letter-spacing:.04em; text-transform:uppercase; font-size:13px; }
+  h1 { font-size:40px; line-height:1.2; margin:10px 0 16px; }
+  h2 { font-size:26px; margin:0 0 16px; }
+  .lead { font-size:19px; color:var(--muted); max-width:720px; }
+  section { padding:36px 0; border-top:1px solid var(--line); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .card { background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:18px; }
+  .card h3 { margin:0 0 8px; font-size:17px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  ol.flow { padding-left:20px; color:var(--muted); }
+  ul.links { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:12px; }
+  ul.links a { display:inline-block; padding:8px 14px; border:1px solid var(--line); border-radius:999px; color:var(--accent); text-decoration:none; }
+  footer { padding:28px 20px 48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+  @media (max-width:600px) { h1 { font-size:30px; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">One-person AI builder · South Korea</div>
+  <h1>An autonomous multi-agent operations system, built and run by one person</h1>
+  <p class="lead">We design and operate a team of specialized AI agents that coordinate work, run scheduled operations, research new ideas, and independently verify results, connected by files, layered rules, and automated checks.</p>
+</header>
+
+<main>
+  <section>
+    <h2>How the agents divide the work</h2>
+    <div class="grid">
+      <div class="card"><h3>Coordinator</h3><p>A chief-of-staff agent is the single point of contact. It routes incoming work to the right agent and consolidates results.</p></div>
+      <div class="card"><h3>Deputy coordinator and operations</h3><p>Runs day-to-day operations and keeps handoff documents and status files current.</p></div>
+      <div class="card"><h3>Routines team</h3><p>Runs scheduled jobs, periodic audits, and weekly retrospectives, and reports through the coordinator.</p></div>
+      <div class="card"><h3>Research lab</h3><p>Tests strategies and ideas in shadow or paper mode, judges results, and proposes candidates for promotion.</p></div>
+      <div class="card"><h3>Independent quality control</h3><p>Re-checks “done” reports and promotion candidates against actual files and results. It reads and reports, and does not edit.</p></div>
+      <div class="card"><h3>Steering committee</h3><p>Holds periodic reviews and records go, hold, and kill decisions in a decision log.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Layered rules</h2>
+    <p class="lead">Operating rules are organized in layers: a top-level index points to topic-specific rule files and a memory map. An automated verification script checks that the layers stay consistent.</p>
+  </section>
+
+  <section>
+    <h2>Verification and audit pipeline</h2>
+    <ol class="flow">
+      <li>The research lab experiments and proposes a change.</li>
+      <li>Quality control independently re-runs the checks and records pass or fail.</li>
+      <li>Only a passing change is handed to execution through a handoff file.</li>
+      <li>Quality control verifies the applied change and rolls back on failure.</li>
+      <li>Before reports go out, a pre-send checklist script blocks reports with missing sources, unverified status claims, or unapproved actions.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Automated pipelines</h2>
+    <div class="grid">
+      <div class="card"><h3>Crypto-market research and execution</h3><p>Research, paper comparison, and execution are separated into distinct stages. Capital, the kill switch, and API keys remain under the operator’s direct control.</p></div>
+      <div class="card"><h3>Quantitative sports-odds research</h3><p>A scheduled pipeline collects data, scores options with a champion model, grades results, and feeds corrections back into the rules.</p></div>
+      <div class="card"><h3>Public content</h3><p>Korean-language informational content on YouTube and blogs, produced with AI tools.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Public links</h2>
+    <ul class="links">
+      <li><a href="https://x.com/FuTSLA">X</a></li>
+      <li><a href="https://github.com/jeonizs">GitHub</a></li>
+      <li><a href="https://www.youtube.com/@GOAT.KOREA_TV">YouTube</a></li>
+      <li><a href="https://search-jeongdap.blogspot.com/">Blog</a></li>
+      <li><a href="https://blog.naver.com/noble2912">Naver Blog</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  Operated by a one-person AI builder in South Korea.<br>
+  Contact: <a href="mailto:founder@jeonizs.dpdns.org">founder@jeonizs.dpdns.org</a>
+</footer>
+</body>
+</html>
