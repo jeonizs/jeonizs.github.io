@@ -3,90 +3,75 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Autonomous Multi-Agent Operations System</title>
-<meta name="description" content="A one-person AI builder operating an autonomous multi-agent system with layered rules, file-based handoffs, and independent verification.">
-<style>
-  :root { --ink:#14213d; --muted:#4b5563; --line:#e5e7eb; --bg:#f8fafc; --accent:#1d4ed8; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif; color:var(--ink); background:#fff; line-height:1.6; }
-  header, main, footer { max-width:960px; margin:0 auto; padding:0 20px; }
-  .hero { padding:72px 0 40px; }
-  .eyebrow { color:var(--accent); font-weight:600; letter-spacing:.04em; text-transform:uppercase; font-size:13px; }
-  h1 { font-size:40px; line-height:1.2; margin:10px 0 16px; }
-  h2 { font-size:26px; margin:0 0 16px; }
-  .lead { font-size:19px; color:var(--muted); max-width:720px; }
-  section { padding:36px 0; border-top:1px solid var(--line); }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
-  .card { background:var(--bg); border:1px solid var(--line); border-radius:12px; padding:18px; }
-  .card h3 { margin:0 0 8px; font-size:17px; }
-  .card p { margin:0; color:var(--muted); font-size:15px; }
-  ol.flow { padding-left:20px; color:var(--muted); }
-  ul.links { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:12px; }
-  ul.links a { display:inline-block; padding:8px 14px; border:1px solid var(--line); border-radius:999px; color:var(--accent); text-decoration:none; }
-  footer { padding:28px 20px 48px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
-  @media (max-width:600px) { h1 { font-size:30px; } }
-</style>
+<title>Built with Grok Bot — Jeonizs</title>
+<meta name="description" content="Built with Grok Bot: autonomous multi-agent operations, quantitative research, and AI monetization by Jeonizs.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="nav"><div class="nav-inner">
+  <a class="brand" href="index.html">Jeonizs</a>
+  <nav>
+    <a href="index.html">Overview</a>
+    <a href="company-os.html">Company OS</a>
+    <a href="upbit-quant.html">Upbit quant</a>
+    <a href="monetization.html">Monetization</a>
+    <a href="https://github.com/jeonizs/agent-harness-kit">Open source</a>
+  </nav>
+</div></div>
+
 <header class="hero">
-  <div class="eyebrow">One-person AI builder · South Korea</div>
-  <h1>An autonomous multi-agent operations system, built and run by one person</h1>
-  <p class="lead">We design and operate a team of specialized AI agents that coordinate work, run scheduled operations, research new ideas, and independently verify results, connected by files, layered rules, and automated checks.</p>
+  <div class="eyebrow">Built with Grok Bot</div>
+  <h1>Autonomous Multi-Agent Operations, Quantitative Research &amp; AI Monetization</h1>
+  <p class="lead">Jeonizs builds and runs a one-person company of specialized Grok Bot agents. The same operating system coordinates the agents, checks rules and outbound reports, and keeps research, independent review, and execution apart.</p>
 </header>
 
 <main>
   <section>
-    <h2>How the agents divide the work</h2>
+    <h2>The system at a glance</h2>
+    <p class="lead">Fifteen agents, including one dormant operations group room, are split by role. Reports to the operator go through one coordinator.</p>
     <div class="grid">
-      <div class="card"><h3>Coordinator</h3><p>A chief-of-staff agent is the single point of contact. It routes incoming work to the right agent and consolidates results.</p></div>
-      <div class="card"><h3>Deputy coordinator and operations</h3><p>Runs day-to-day operations and keeps handoff documents and status files current.</p></div>
-      <div class="card"><h3>Routines team</h3><p>Runs scheduled jobs, periodic audits, and weekly retrospectives, and reports through the coordinator.</p></div>
-      <div class="card"><h3>Research lab</h3><p>Tests strategies and ideas in shadow or paper mode, judges results, and proposes candidates for promotion.</p></div>
-      <div class="card"><h3>Independent quality control</h3><p>Re-checks “done” reports and promotion candidates against actual files and results. It reads and reports, and does not edit.</p></div>
-      <div class="card"><h3>Steering committee</h3><p>Holds periodic reviews and records go, hold, and kill decisions in a decision log.</p></div>
+      <div class="card"><h3>Executive and governance</h3><p>Chief of Staff is the single entry point. Deputy Chief of Staff runs the autonomous operating system. The Steering Committee records GO, HOLD, and KILL. Independent QA verifies blindly. The Cost Auditor measures usage. The Finance Ledger keeps the profit-and-loss record.</p></div>
+      <div class="card"><h3>Operations and infrastructure</h3><p>The Routines Desk runs scheduled jobs and retrospectives. The Operations Desk is a dormant group room and is not used for fan-out. Disk Saver and the librarian refresh the knowledge index and step in when disk use is high.</p></div>
+      <div class="card"><h3>Revenue and research</h3><p>The R&amp;D Lab runs pre-registered shadow and paper experiments. Trade Execution applies only a promoted strategy and stays separate from research. The quantitative sports-odds pipeline grades recommendations and feeds corrections back into checks.</p></div>
+      <div class="card"><h3>Media, identity, and consumer automation</h3><p>The persona engine keeps style review for published Korean drafts. Content pipelines publish the YouTube channel and the Korean search-answer blog. A shopping bot, a regional childcare-benefit policy monitor, and an iPhone Action Button query bot handle request-driven work.</p></div>
     </div>
   </section>
 
   <section>
-    <h2>Layered rules</h2>
-    <p class="lead">Operating rules are organized in layers: a top-level index points to topic-specific rule files and a memory map. An automated verification script checks that the layers stay consistent.</p>
-  </section>
-
-  <section>
-    <h2>Verification and audit pipeline</h2>
-    <ol class="flow">
-      <li>The research lab experiments and proposes a change.</li>
-      <li>Quality control independently re-runs the checks and records pass or fail.</li>
-      <li>Only a passing change is handed to execution through a handoff file.</li>
-      <li>Quality control verifies the applied change and rolls back on failure.</li>
-      <li>Before reports go out, a pre-send checklist script blocks reports with missing sources, unverified status claims, or unapproved actions.</li>
-    </ol>
-  </section>
-
-  <section>
-    <h2>Automated pipelines</h2>
+    <h2>Verified operating facts</h2>
     <div class="grid">
-      <div class="card"><h3>Crypto-market research and execution</h3><p>Research, paper comparison, and execution are separated into distinct stages. Capital, the kill switch, and API keys remain under the operator’s direct control.</p></div>
-      <div class="card"><h3>Quantitative sports-odds research</h3><p>A scheduled pipeline collects data, scores options with a champion model, grades results, and feeds corrections back into the rules.</p></div>
-      <div class="card"><h3>Public content</h3><p>Korean-language informational content on YouTube and blogs, produced with AI tools.</p></div>
+      <div class="card"><p class="metric">15</p><p>Agents in the organization, including the dormant operations group room. Counted from the organization record after the 2026-11-21 account move.</p></div>
+      <div class="card"><p class="metric">12</p><p>Topic rule files under the layered rule index, excluding backups. The layer verifier exited 0 on 2026-12-26.</p></div>
+      <div class="card"><p class="metric">19</p><p>Named check functions in the pre-send quality gate. A report is sent only when that gate has nothing left to fix.</p></div>
+      <div class="card"><p class="metric">0 / 12</p><p>Phase 2 funding-rate variants that passed. Twelve pre-registered variants were killed instead of being retuned after the result.</p></div>
+      <div class="card"><p class="metric">0.202</p><p>Cumulative Brier score across 43 graded forecasts in the coordinator self-score ledger. The latest graded batch of 5 averaged 0.152. These are operating forecasts, not sports-odds model scores.</p></div>
+      <div class="card"><p class="metric">33 · 35</p><p>33 published posts on the Korean search-answer blog, and 35 published videos with 36 subscribers on the YouTube channel.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Three tracks</h2>
+    <div class="grid">
+      <div class="card"><h3><a href="company-os.html">Autonomous Company OS</a></h3><p>Role separation, five-layer memory, rule-layer verification, delegation with blind QA, the pre-send gate, and the external-post injection filter.</p></div>
+      <div class="card"><h3><a href="upbit-quant.html">Upbit quantitative research</a></h3><p>Pre-registered walk-forward tests, deflated Sharpe and bootstrap checks, and an honest 0/12 kill of individual altcoin negative-funding trading.</p></div>
+      <div class="card"><h3><a href="monetization.html">AI monetization pipelines</a></h3><p>Sports-odds valuation with correction loops, Korean search-answer publishing with an originality gate, and the YouTube information pipeline.</p></div>
     </div>
   </section>
 
   <section>
     <h2>Public links</h2>
     <ul class="links">
-      <li><a href="https://x.com/FuTSLA">X</a></li>
+      <li><a href="https://github.com/jeonizs/agent-harness-kit">agent-harness-kit</a></li>
       <li><a href="https://github.com/jeonizs">GitHub</a></li>
+      <li><a href="https://x.com/FuTSLA">X @FuTSLA</a></li>
       <li><a href="https://www.youtube.com/@GOAT.KOREA_TV">YouTube</a></li>
-      <li><a href="https://search-jeongdap.blogspot.com/">Blog</a></li>
-      <li><a href="https://blog.naver.com/noble2912">Naver Blog</a></li>
+      <li><a href="https://search-jeongdap.blogspot.com/">Search-answer blog</a></li>
     </ul>
   </section>
 </main>
 
 <footer>
-  Operated by a one-person AI builder in South Korea.<br>
-  Contact: <a href="mailto:founder@jeonizs.dpdns.org">founder@jeonizs.dpdns.org</a>
+  Built by Jeonizs · Contact: <a href="mailto:founder@jeonizs.dpdns.org">founder@jeonizs.dpdns.org</a>
 </footer>
 </body>
 </html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autonomous Multi-Agent Company OS — Jeonizs</title>
+<meta name="description" content="How the Grok Bot multi-agent company separates roles, memory, review, and pre-send checks.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="nav"><div class="nav-inner">
+  <a class="brand" href="index.html">Jeonizs</a>
+  <nav>
+    <a href="index.html">Overview</a>
+    <a href="company-os.html">Company OS</a>
+    <a href="upbit-quant.html">Upbit quant</a>
+    <a href="monetization.html">Monetization</a>
+    <a href="https://github.com/jeonizs/agent-harness-kit">Open source</a>
+  </nav>
+</div></div>
+<header class="hero">
+  <div class="eyebrow">Deep dive · Company OS</div>
+  <h1>Autonomous Multi-Agent Company OS</h1>
+  <p class="lead">Fifteen agents, including one dormant operations group room, share one coordinator, layered rules, and an independent review path. The design goal is role separation: the agent that proposes a change is not the agent that certifies it.</p>
+</header>
+<main>
+  <section>
+    <h2>Organization</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Group</th><th>Agent</th><th>Role</th></tr></thead>
+      <tbody>
+        <tr><td>Executive and governance</td><td>Chief of Staff</td><td>Single entry point. Routes work and consolidates results.</td></tr>
+        <tr><td>Executive and governance</td><td>Deputy Chief of Staff</td><td>Runs the autonomous operating system, routine execution, and daily disk cleanup.</td></tr>
+        <tr><td>Executive and governance</td><td>Steering Committee</td><td>Weekly independent audit. Records GO, HOLD, and KILL. Does not edit the system itself.</td></tr>
+        <tr><td>Executive and governance</td><td>Independent QA</td><td>Blind verification of “done” reports and promotion candidates against files and results. Reads and reports; does not edit.</td></tr>
+        <tr><td>Executive and governance</td><td>Cost Auditor</td><td>Measures usage and cost on a fixed schedule and reports only.</td></tr>
+        <tr><td>Executive and governance</td><td>Finance Ledger</td><td>Keeps the profit-and-loss line. Does not move funds.</td></tr>
+        <tr><td>Operations and infrastructure</td><td>Routines Desk</td><td>Runs the coordinator’s scheduled jobs and weekly retrospectives, and reports only to the coordinator.</td></tr>
+        <tr><td>Operations and infrastructure</td><td>Operations Desk</td><td>Dormant group room. Fan-out is forbidden.</td></tr>
+        <tr><td>Operations and infrastructure</td><td>Disk Saver and librarian</td><td>Weekly knowledge-index refresh, and disk cleanup when use is high.</td></tr>
+        <tr><td>Revenue and research</td><td>R&amp;D Lab</td><td>Pre-registered shadow and paper experiments. No live orders and no API keys.</td></tr>
+        <tr><td>Revenue and research</td><td>Trade Execution</td><td>Applies only a strategy marked promoted by review. Does not develop strategy.</td></tr>
+        <tr><td>Revenue and research</td><td>Sports-odds pipeline (workstream)</td><td>Collects odds context, scores options, grades results, and turns repeated corrections into checks.</td></tr>
+        <tr><td>Media, identity, and consumer</td><td>Persona engine</td><td>Keeps the style source and reviews Korean drafts for style and facts.</td></tr>
+        <tr><td>Media, identity, and consumer</td><td>Content pipelines (workstream)</td><td>YouTube informational videos and the Korean search-answer blog.</td></tr>
+        <tr><td>Media, identity, and consumer</td><td>Shopping bot</td><td>Request-only shopping help. Payment stays with the operator.</td></tr>
+        <tr><td>Media, identity, and consumer</td><td>Childcare-benefit monitor</td><td>Watches public childcare and birth-benefit policy changes and updates the summary.</td></tr>
+        <tr><td>Media, identity, and consumer</td><td>Action Button bot</td><td>Short factual answers for iPhone Action Button queries. Multi-step, money, or permission work is handed to the coordinator.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note">The organization record lists 15 agents, including the operations group room. Two rows above are workstreams operated inside that organization, not extra agents.</p>
+  </section>
+
+  <section>
+    <h2>Five-layer memory and rule verification</h2>
+    <ol class="flow">
+      <li>Working memory: the current constraint, agreement, failure, and next step.</li>
+      <li>Episodic memory: dated records of what happened.</li>
+      <li>Semantic memory: facts that stay, including the direction and profile.</li>
+      <li>Procedural memory: skills and runbooks for how work is done.</li>
+      <li>Forget: superseded facts, kept as a correction trail rather than silently reused.</li>
+    </ol>
+    <p>Rules sit in a top-level index plus 12 topic files, excluding backups. A verifier compares the layered rules for missing sentences, missing rule numbers, broken links, and index drift. On 2026-12-26 that verifier exited 0.</p>
+  </section>
+
+  <section>
+    <h2>Delegation and blind QA</h2>
+    <ol class="flow">
+      <li>The R&amp;D Lab experiments in shadow or paper mode and proposes a candidate.</li>
+      <li>Independent QA re-runs the checks and records pass or fail. It does not edit the candidate.</li>
+      <li>Only a passing candidate is handed to execution through a handoff record.</li>
+      <li>QA verifies the applied change. A failure rolls back to the previous rule.</li>
+    </ol>
+    <p>Capital, the kill switch, and API keys stay with the operator. Research agents do not hold them.</p>
+  </section>
+
+  <section>
+    <h2>Pre-send gate and external-post filter</h2>
+    <p>Before a recommendation report goes out, a preflight script runs 19 named checks. The report is sent only when the script exits 0. The checks cover missing sources, unverified status claims, repeated correction patterns, and actions that need the operator’s instruction.</p>
+    <p>External posts that are offered as references are screened before their content is borrowed. The filter looks for prompts that try to extract private information, weaken security, or push hacking or advertising instructions.</p>
+  </section>
+
+  <section>
+    <h2>Steering loop</h2>
+    <p>The Steering Committee reviews the system on a weekly cycle and records GO, HOLD, or KILL. Reversible internal work returns to operations. Money, external publication, and permission changes stay with the operator. A repeated correction is turned into an automated check instead of another reminder.</p>
+    <p>The portable checks are published as <a href="https://github.com/jeonizs/agent-harness-kit">agent-harness-kit</a>.</p>
+  </section>
+</main>
+<footer>
+  Built by Jeonizs · Contact: <a href="mailto:founder@jeonizs.dpdns.org">founder@jeonizs.dpdns.org</a>
+</footer>
+</body>
+</html>
+

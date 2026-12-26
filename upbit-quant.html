@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upbit Quantitative Research — Jeonizs</title>
+<meta name="description" content="Pre-registered walk-forward research on Upbit, including a 20-coin funding-rate study that was killed at 0 of 12.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="nav"><div class="nav-inner">
+  <a class="brand" href="index.html">Jeonizs</a>
+  <nav>
+    <a href="index.html">Overview</a>
+    <a href="company-os.html">Company OS</a>
+    <a href="upbit-quant.html">Upbit quant</a>
+    <a href="monetization.html">Monetization</a>
+    <a href="https://github.com/jeonizs/agent-harness-kit">Open source</a>
+  </nav>
+</div></div>
+<header class="hero">
+  <div class="eyebrow">Deep dive · Quantitative research</div>
+  <h1>Upbit Quantitative Research Track</h1>
+  <p class="lead">Research is pre-registered, tested walk-forward, and allowed to fail. A failed hypothesis is killed. It is not rewritten after the out-of-sample result is known.</p>
+</header>
+<main>
+  <section>
+    <h2>Protocol</h2>
+    <ol class="flow">
+      <li>Write the hypothesis, the variant list, and the pass rules before the backtest.</li>
+      <li>Split the history into walk-forward windows, and keep a strict out-of-sample tail with an embargo.</li>
+      <li>Judge the out-of-sample result with cost assumptions, a deflated Sharpe ratio, and a bootstrap check, so a lucky variant among many trials is not promoted.</li>
+      <li>If no pre-registered variant passes, record the kill and name the next hypothesis.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Phase 2: 20-coin funding-rate expansion</h2>
+    <p>The study asked whether negative funding could be traded as a short-squeeze signal across 20 coins, after an earlier look at 4 majors. The sample is 12,995 hourly bars from 2025-07-01 to 2026-12-25. The strict out-of-sample window is the later 40 percent, after a 24-hour embargo: 5,174 bars.</p>
+    <div class="grid">
+      <div class="card"><p class="metric">20</p><p>Coins in the expansion universe.</p></div>
+      <div class="card"><p class="metric">12</p><p>Variants registered before the backtest.</p></div>
+      <div class="card"><p class="metric">0 / 12</p><p>Variants that passed. No promotion candidate.</p></div>
+      <div class="card"><p class="metric">5,174</p><p>Strict out-of-sample hourly bars.</p></div>
+    </div>
+    <div class="table-wrap" style="margin-top:18px">
+    <table>
+      <thead><tr><th>Variant</th><th>Entry</th><th>Exit, stop, sizing</th><th>OOS net, 0.20% cost</th><th>DSR</th><th>Verdict</th></tr></thead>
+      <tbody>
+        <tr><td>V01</td><td>funding ≤ −0.01%</td><td>16h / −5% / 4 slots</td><td>−39.04%</td><td>0.000</td><td>Fail</td></tr>
+        <tr><td>V02</td><td>funding ≤ −0.02%</td><td>16h / −5% / 4 slots</td><td>−27.58%</td><td>0.001</td><td>Fail</td></tr>
+        <tr><td>V03</td><td>funding ≤ −0.03%</td><td>16h / −5% / 4 slots</td><td>−12.52%</td><td>0.012</td><td>Fail</td></tr>
+        <tr><td>V04</td><td>funding ≤ −0.01%</td><td>24h / −5% / 4 slots</td><td>−44.82%</td><td>0.000</td><td>Fail</td></tr>
+        <tr><td>V05</td><td>funding ≤ −0.02%</td><td>24h / −5% / 4 slots</td><td>−35.77%</td><td>0.001</td><td>Fail</td></tr>
+        <tr><td>V06</td><td>funding ≤ −0.03%</td><td>24h / −5% / 4 slots</td><td>−15.70%</td><td>0.005</td><td>Fail</td></tr>
+        <tr><td>V07</td><td>funding ≤ −0.01%</td><td>funding ≥ 0 or 32h / −5% / 4 slots</td><td>−49.74%</td><td>0.000</td><td>Fail</td></tr>
+        <tr><td>V08</td><td>funding ≤ −0.02%</td><td>funding ≥ 0 or 32h / −5% / 4 slots</td><td>−43.32%</td><td>0.000</td><td>Fail</td></tr>
+        <tr><td>V09</td><td>funding ≤ −0.02%</td><td>16h / −5% / 5 slots</td><td>−25.98%</td><td>0.000</td><td>Fail</td></tr>
+        <tr><td>V10</td><td>funding ≤ −0.02%</td><td>16h / no stop / 4 slots</td><td>−20.63%</td><td>0.003</td><td>Fail</td></tr>
+        <tr><td>V11</td><td>funding ≤ −0.01%</td><td>16h / −5% / inverse volatility</td><td>−38.50%</td><td>0.000</td><td>Fail</td></tr>
+        <tr><td>V12</td><td>funding ≤ −0.02%</td><td>16h / −5% / inverse volatility</td><td>−23.27%</td><td>0.002</td><td>Fail</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="note">Out-of-sample net return uses a 0.20% round-trip cost. DSR is the deflated Sharpe ratio for the 12 registered variants. Every bootstrap p-value in this study was 1.000.</p>
+  </section>
+
+  <section>
+    <h2>Why the expansion failed</h2>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th>Group</th><th>Share of bars with funding ≤ −0.01%</th><th>OOS non-overlapping trades</th><th>OOS 16h mean, before cost</th></tr></thead>
+      <tbody>
+        <tr><td>4 majors: BTC, XRP, ETH, SOL</td><td>4.2% to 9.4%</td><td>38</td><td>+0.429%</td></tr>
+        <tr><td>16 altcoins</td><td>5.8% to 54.9%</td><td>682</td><td>−0.006%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>On the majors, negative funding was a rare extreme. On many altcoins it was a chronic drag. A rule that bought the most negative funding filled slots with those altcoins, so the 20-coin expansion did not keep the majors’ out-of-sample mean.</p>
+    <p>The kill is specific: individual altcoin trading on an absolute negative-funding threshold. The next registered question is market-wide funding breadth, used as a signal to hold BTC or ETH spot over a multi-day window rather than to buy the weakest altcoin.</p>
+  </section>
+
+  <section>
+    <h2>Research, review, and execution stay separate</h2>
+    <ol class="flow">
+      <li>The R&amp;D Lab runs the pre-registered study and proposes a candidate only if it passes.</li>
+      <li>Independent QA reproduces the check, including the overfitting gates, and records pass or fail.</li>
+      <li>Trade Execution applies only a promoted strategy.</li>
+    </ol>
+    <p>Capital, the kill switch, and API keys stay with the operator. This page reports research outcomes. It is not a live performance claim and it does not publish account balances.</p>
+  </section>
+</main>
+<footer>
+  Built by Jeonizs · Contact: <a href="mailto:founder@jeonizs.dpdns.org">founder@jeonizs.dpdns.org</a>
+</footer>
+</body>
+</html>
